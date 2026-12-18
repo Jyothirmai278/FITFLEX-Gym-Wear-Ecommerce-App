@@ -1,17 +1,72 @@
-# fitflex
+# FITFLEX – Gym Wear E-commerce Mobile Application
 
-A new Flutter project.
+A mobile e-commerce application for gym wear, developed using Flutter and Dart.
+
+## Features
+
+- Login and Signup UI
+- Product browsing and search
+- Category-based product filtering
+- Product details and size selection
+- Wishlist management
+- Shopping cart with quantity updates
+- Checkout form with validation
+- Demo order placement
+- Order history and tracking
+- Order cancellation
+- User profile management
+
+## Technologies Used
+
+- Flutter
+- Dart
+- Material Design
+
+## Project Structure
+
+```text
+lib/
+  main.dart
+
+android/
+ios/
+web/
+test/
+pubspec.yaml
+```
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+1. Clone the repository:
 
-A few resources to get you started if this is your first Flutter project:
+```bash
+git clone https://github.com/Jyothirmai278/FITFLEX-Gym-Wear-Ecommerce-App.git
+```
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+2. Navigate to the project directory:
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+cd FITFLEX-Gym-Wear-Ecommerce-App
+```
+
+3. Install dependencies:
+
+```bash
+flutter pub get
+```
+
+4. Run the application:
+
+```bash
+flutter run
+```
+
+## Note
+
+This is a demo application. Authentication, order tracking, and order management are implemented for demonstration purposes. The application does not use a live backend, database, or payment gateway.
+
+## Developer
+
+**Jyothirmai Jorrigala**
+
+[GitHub Repository](https://github.com/Jyothirmai278/FITFLEX-Gym-Wear-Ecommerce-App)
